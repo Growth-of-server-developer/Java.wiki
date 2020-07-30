@@ -1,2 +1,2 @@
-[Thread Dump]()
-[Heap Dump]()
+- [Thread Dump](https://github.com/Growth-of-server-developer/Java/wiki/Thread-Dump)
+- [Heap Dump](https://github.com/Growth-of-server-developer/Java/wiki/Heap-Dump)
