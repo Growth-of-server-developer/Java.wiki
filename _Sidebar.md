@@ -1,4 +1,4 @@
-# Effective Java
+## Effective Java
 
-# Trouble Shooting
-- ## Thread Dump
+## Trouble Shooting
+- ### Thread Dump
