@@ -31,7 +31,7 @@ jstack 10975 > thread_dump_20200730.log
 ```
 
 2. kill 사용
-위 방법 그대로 PID를 확인한다. (여기선 jps 말고 ps 명령어를 사용하였다.)
+위 방법 그대로 PID를 확인한다. (여기선 jps 말고 ps 명령어를 사용하였다. ps 명령어가 옵션을 모두 보여주는 것 같다.)
 ```bash
 ps -ef | grep confluence
 ```
@@ -127,5 +127,6 @@ Full thread dump OpenJDK 64-Bit Server VM (25.181-b13 mixed mode):
 	- None
 ```
 
-이를 좀 더 편하게 분석하기 위해 
-Eclipse Memory Analyzer
+- 읽는 법
+- 스레드 상태
+- 락
