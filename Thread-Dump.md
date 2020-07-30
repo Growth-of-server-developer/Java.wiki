@@ -23,6 +23,7 @@ PID가 10975라면,
 jstack 10975
 ```
 여기서 주의할 점은 "thread dump가 어디에 생성되는가?" 이다.
-위 명령어만 입력했을 경우 STDOUT(표준 출력)으로 출력된다.
+위 명령어만 입력했을 경우 STDOUT(표준 출력)으로 출력된다. 그렇기에 명령어만 입력한다고 현재 경로에 떡하니 스레드 덤프가 생성되는건 아니다. 필자의 경우 WAS(Web Application Server)이기에 로그 파일(catlina.out)에 남게 된다.
+따라서 
 
 Eclipse Memory Analyzer
