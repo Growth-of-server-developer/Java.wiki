@@ -130,3 +130,5 @@ Full thread dump OpenJDK 64-Bit Server VM (25.181-b13 mixed mode):
 - 읽는 법
 - 스레드 상태
 - 락
+
+[참고0](https://sjh836.tistory.com/151)
